@@ -1,6 +1,7 @@
 ## Olá sou o Lucas
  - Formado em engenharia de computação;
  - Pós graduando em machine learning engineering;
+ - Professor convidado do SENAI - Automotiva para os cursos de Data Science;
  - Apaixonado por tecnologia, imerso na cultura orientada a dados e na cultura ágil, focado na transformação e na inovação através da tecnologia. Possuo experiência sólida na área de dados, atuando principalmente com dados de custo das tabelas de preço referenciais. Realizando o desenvolvimento e manutenção de sistemas para automatização de processos e cálculo das metodologias de preço, criação de PowerBI para acompanhamento dos dados históricos para a tomada de decisão e na modelagem de banco de dados para esses sistemas. Apto para realizar à analise e processamento de dados de diversas fontes, realizando também ETL/ELT dos dados. 
 - Linguagens, frameworks, BDs e Clouds princiapis: 
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" height="40" width="40" />  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" width="40" />
