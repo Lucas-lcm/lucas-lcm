@@ -1,6 +1,6 @@
 # Hi there, I'm Lucas! 👋
 
-### Tech Lead | Computer Engineer | Machine Learning Engineering Student
+### Tech Lead | Computer Engineer | Machine Learning Engineering Specialist
 
 I operate at the intersection of **Data Engineering** and **Business Strategy**. My career is defined by using technology to solve complex productivity bottlenecks and lead high-performance teams.
 
