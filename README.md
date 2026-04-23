@@ -4,7 +4,7 @@
 
 I operate at the intersection of **Data Engineering** and **Business Strategy**. My career is defined by using technology to solve complex productivity bottlenecks and lead high-performance teams.
 
-Currently, I work at **Marsh McLennan** as a Tech Lead for regional integration projects (LATAM and Caribbean) and serve as a **Guest Professor at SENAI**, shaping the next generation of data professionals.
+Currently, at **GFT**, I'am key player in the digital transformation of a critical sector, automating the entire data stream and converting weekly reporting into a near-real-time process, using APIs to ensure high accuracy and confidence in metrics. 
 
 ---
 
