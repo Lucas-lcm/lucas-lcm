@@ -1,8 +1,8 @@
 # Hi there, I'm Lucas! 👋
 
-### Tech Lead | Computer Engineer | Machine Learning Engineering Specialist
+### Senior Data Analyst | Machine Learning and AI Specialist | Digital Management and Transformation
 
-I operate at the intersection of **Data Engineering** and **Business Strategy**. My career is defined by using technology to solve complex productivity bottlenecks and lead high-performance teams.
+Computer Engineer and post-graduate in Machine Learning Engineering, I work at the intersection between Data Engineering, Artificial Intelligence and business strategy. My passion is transforming complex data into practical solutions that drive productivity, optimize processes and enhance decision-making.
 
 Currently, at **GFT**, I'am key player in the digital transformation of a critical sector, automating the entire data stream and converting weekly reporting into a near-real-time process, using APIs to ensure high accuracy and confidence in metrics. 
 
@@ -24,13 +24,12 @@ Currently, at **GFT**, I'am key player in the digital transformation of a critic
 <br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" width="40" alt="Python" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" height="40" width="40" alt="R" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="40" width="40" alt="Rust" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="40" width="40" alt="C#" />
 
 **Web & Frameworks**
 <br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" height="40" width="40" alt="Flask" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" height="40" width="40" alt="Django" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" height="40" width="40" alt="FastAPI" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="40" width="40" alt="NPM" />
 
 **Data, Cloud & DBs**
@@ -38,7 +37,6 @@ Currently, at **GFT**, I'am key player in the digital transformation of a critic
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" width="40" alt="PostgreSQL" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="40" width="40" alt="SQLite" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" width="40" alt="AWS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" height="40" width="40" alt="GCP" />
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=Snowflake&logoColor=white" height="40" alt="Snowflake" />
 
 ---
